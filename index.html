@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | LifeFlow Blood Bank</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body data-page="home">
+<header class="site-header">
+  <a class="logo" href="index.html">LifeFlow Blood Bank</a>
+  <button id="menuBtn" aria-label="Toggle menu">Menu</button>
+  <nav id="nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="find-blood.html">Find Blood</a></li>
+      <li><a href="donate.html">Become a Donor</a></li>
+      <li><a href="eligibility.html">Can I Donate?</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="themeBtn" aria-label="Switch dark mode">Dark mode</button>
+</header>
+<main>
+<section class="hero">
+  <h1>Every 2 seconds, someone needs blood.</h1>
+  <p>Pick your blood group to see who can donate to you.</p>
+  <div class="checker">
+    <label for="myGroup">Your blood group</label>
+    <select id="myGroup">
+      <option value="">Choose...</option>
+      <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+      <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+    </select>
+    <p id="compatResult" aria-live="polite">Your result will appear here.</p>
+  </div>
+</section>
+
+<section class="stats">
+  <article><strong data-target="1200">0</strong><span>Units collected this year</span></article>
+  <article><strong data-target="350">0</strong><span>Registered donors</span></article>
+  <article><strong data-target="4">0</strong><span>Partner blood banks</span></article>
+</section>
+
+<section class="content">
+  <h2>Why donate blood?</h2>
+  <ul>
+    <li>One donation can help save up to three lives.</li>
+    <li>The body replaces donated blood within a few weeks.</li>
+    <li>Hospitals need a steady supply for surgeries, accidents and cancer care.</li>
+  </ul>
+
+  <h2>Blood group compatibility</h2>
+  <div class="table-wrap">
+  <table>
+    <caption>Who can donate to whom</caption>
+    <thead><tr><th>Recipient</th><th>Can receive from</th></tr></thead>
+    <tbody>
+      <tr><td>A+</td><td>A+, A-, O+, O-</td></tr>
+      <tr><td>A-</td><td>A-, O-</td></tr>
+      <tr><td>B+</td><td>B+, B-, O+, O-</td></tr>
+      <tr><td>B-</td><td>B-, O-</td></tr>
+      <tr><td>AB+</td><td>All groups</td></tr>
+      <tr><td>AB-</td><td>A-, B-, AB-, O-</td></tr>
+      <tr><td>O+</td><td>O+, O-</td></tr>
+      <tr><td>O-</td><td>O-</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p><a class="btn" href="donate.html">Register as a donor</a></p>
+</section>
+</main>
+<footer class="site-footer">
+  <p>LifeFlow Blood Bank Information Website. College project for Web Technology Lab (34261107), MITS Gwalior. Sample data only.</p>
+</footer>
+</body>
+</html>

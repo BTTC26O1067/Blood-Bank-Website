@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Become a Donor | LifeFlow Blood Bank</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body data-page="donate">
+<header class="site-header">
+  <a class="logo" href="index.html">LifeFlow Blood Bank</a>
+  <button id="menuBtn" aria-label="Toggle menu">Menu</button>
+  <nav id="nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="find-blood.html">Find Blood</a></li>
+      <li><a href="donate.html">Become a Donor</a></li>
+      <li><a href="eligibility.html">Can I Donate?</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="themeBtn" aria-label="Switch dark mode">Dark mode</button>
+</header>
+<main>
+<section class="content narrow">
+  <h1>Become a donor</h1>
+  <p>Fill in the form. We will contact you when your blood group is needed.</p>
+  <form id="donorForm" data-validate novalidate>
+    <fieldset>
+      <legend>Donor details</legend>
+      <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" required minlength="3"><small class="err"></small></div>
+      <div class="field"><label for="age">Age</label><input id="age" name="age" type="number" min="18" max="65" required><small class="err"></small></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required><small class="err"></small></div>
+      <div class="field"><label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" required pattern="[6-9][0-9]{9}"><small class="err"></small></div>
+      <div class="field"><label for="group">Blood group</label>
+        <select id="group" name="group" required>
+          <option value="">Choose...</option>
+          <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+          <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+        </select><small class="err"></small></div>
+      <div class="field check"><input id="consent" name="consent" type="checkbox" required><label for="consent">I confirm the details above are correct.</label><small class="err"></small></div>
+    </fieldset>
+    <button class="btn" type="submit">Register as donor</button>
+    <p id="formMsg" class="ok" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+<footer class="site-footer">
+  <p>LifeFlow Blood Bank Information Website. College project for Web Technology Lab (34261107), MITS Gwalior. Sample data only.</p>
+</footer>
+</body>
+</html>

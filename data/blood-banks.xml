@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bloodbanks>
+  <bank id="1">
+    <name>City Blood Centre</name><city>Gwalior</city><phone>0751-0000001</phone>
+    <stock group="A+">12</stock><stock group="A-">3</stock><stock group="B+">15</stock><stock group="B-">2</stock>
+    <stock group="AB+">5</stock><stock group="AB-">1</stock><stock group="O+">20</stock><stock group="O-">4</stock>
+  </bank>
+  <bank id="2">
+    <name>Red Cross Blood Bank</name><city>Indore</city><phone>0731-0000002</phone>
+    <stock group="A+">8</stock><stock group="A-">0</stock><stock group="B+">10</stock><stock group="B-">1</stock>
+    <stock group="AB+">2</stock><stock group="AB-">0</stock><stock group="O+">14</stock><stock group="O-">2</stock>
+  </bank>
+  <bank id="3">
+    <name>Lifeline Blood Centre</name><city>Bhopal</city><phone>0755-0000003</phone>
+    <stock group="A+">6</stock><stock group="A-">2</stock><stock group="B+">9</stock><stock group="B-">3</stock>
+    <stock group="AB+">4</stock><stock group="AB-">2</stock><stock group="O+">11</stock><stock group="O-">0</stock>
+  </bank>
+  <bank id="4">
+    <name>District Hospital Blood Bank</name><city>Gwalior</city><phone>0751-0000004</phone>
+    <stock group="A+">4</stock><stock group="A-">1</stock><stock group="B+">7</stock><stock group="B-">0</stock>
+    <stock group="AB+">3</stock><stock group="AB-">1</stock><stock group="O+">9</stock><stock group="O-">1</stock>
+  </bank>
+</bloodbanks>

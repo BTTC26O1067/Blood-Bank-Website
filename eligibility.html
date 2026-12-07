@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can I Donate? | LifeFlow Blood Bank</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body data-page="eligibility">
+<header class="site-header">
+  <a class="logo" href="index.html">LifeFlow Blood Bank</a>
+  <button id="menuBtn" aria-label="Toggle menu">Menu</button>
+  <nav id="nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="find-blood.html">Find Blood</a></li>
+      <li><a href="donate.html">Become a Donor</a></li>
+      <li><a href="eligibility.html">Can I Donate?</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="themeBtn" aria-label="Switch dark mode">Dark mode</button>
+</header>
+<main>
+<section class="content narrow">
+  <h1>Can I donate?</h1>
+  <p>Enter your details for a quick check. This is a guide, not medical advice. The doctor at the centre decides.</p>
+  <div class="field"><label for="eAge">Age</label><input id="eAge" type="number" min="1" max="100"></div>
+  <div class="field"><label for="eWeight">Weight (kg)</label><input id="eWeight" type="number" min="1" max="250"></div>
+  <div class="field"><label for="eDays">Days since last donation</label><input id="eDays" type="number" min="0" placeholder="0 if never donated"></div>
+  <div class="field check"><input id="eWell" type="checkbox"><label for="eWell">I feel healthy today (no fever, cold or infection)</label></div>
+  <button id="eBtn" class="btn" type="button">Check eligibility</button>
+  <p id="eResult" aria-live="polite"></p>
+
+  <h2>What happens on donation day</h2>
+  <ol>
+    <li>Registration and ID check</li>
+    <li>Short health screening</li>
+    <li>Donation (about 10 minutes)</li>
+    <li>Rest and a snack</li>
+  </ol>
+</section>
+</main>
+<footer class="site-footer">
+  <p>LifeFlow Blood Bank Information Website. College project for Web Technology Lab (34261107), MITS Gwalior. Sample data only.</p>
+</footer>
+</body>
+</html>

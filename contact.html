@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | LifeFlow Blood Bank</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body data-page="contact">
+<header class="site-header">
+  <a class="logo" href="index.html">LifeFlow Blood Bank</a>
+  <button id="menuBtn" aria-label="Toggle menu">Menu</button>
+  <nav id="nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="find-blood.html">Find Blood</a></li>
+      <li><a href="donate.html">Become a Donor</a></li>
+      <li><a href="eligibility.html">Can I Donate?</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="themeBtn" aria-label="Switch dark mode">Dark mode</button>
+</header>
+<main>
+<section class="content narrow">
+  <h1>Contact us</h1>
+  <form id="contactForm" data-validate novalidate>
+    <div class="field"><label for="cName">Name</label><input id="cName" name="cName" type="text" required minlength="3"><small class="err"></small></div>
+    <div class="field"><label for="cEmail">Email</label><input id="cEmail" name="cEmail" type="email" required><small class="err"></small></div>
+    <div class="field"><label for="cMsg">Message</label><textarea id="cMsg" name="cMsg" rows="4" required minlength="10"></textarea><small class="err"></small></div>
+    <button class="btn" type="submit">Send message</button>
+    <p id="cMsgOut" class="ok" aria-live="polite"></p>
+  </form>
+
+  <h2>Questions people ask</h2>
+  <details><summary>How often can I donate?</summary><p>Whole blood can be donated every 90 days.</p></details>
+  <details><summary>Does donating hurt?</summary><p>Only a small pinch when the needle goes in.</p></details>
+  <details><summary>Is the data on this site real?</summary><p>No. This is a college project with sample data.</p></details>
+</section>
+</main>
+<footer class="site-footer">
+  <p>LifeFlow Blood Bank Information Website. College project for Web Technology Lab (34261107), MITS Gwalior. Sample data only.</p>
+</footer>
+</body>
+</html>

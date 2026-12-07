@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find Blood | LifeFlow Blood Bank</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body data-page="find">
+<header class="site-header">
+  <a class="logo" href="index.html">LifeFlow Blood Bank</a>
+  <button id="menuBtn" aria-label="Toggle menu">Menu</button>
+  <nav id="nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="find-blood.html">Find Blood</a></li>
+      <li><a href="donate.html">Become a Donor</a></li>
+      <li><a href="eligibility.html">Can I Donate?</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="themeBtn" aria-label="Switch dark mode">Dark mode</button>
+</header>
+<main>
+<section class="content">
+  <h1>Find blood near you</h1>
+  <p>Choose a blood group and, if you like, type a city. Stock data is loaded from an XML file.</p>
+  <div class="filters">
+    <label for="fGroup">Blood group</label>
+    <select id="fGroup">
+      <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+      <option>AB+</option><option>AB-</option><option selected>O+</option><option>O-</option>
+    </select>
+    <label for="fCity">City</label>
+    <input id="fCity" type="text" placeholder="e.g. Gwalior">
+  </div>
+  <p id="xmlStatus" aria-live="polite">Loading data...</p>
+  <div class="table-wrap">
+  <table>
+    <caption>Blood stock by centre</caption>
+    <thead><tr><th>Centre</th><th>City</th><th>Phone</th><th>Units</th><th>Status</th></tr></thead>
+    <tbody id="stockBody"></tbody>
+  </table>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <p>LifeFlow Blood Bank Information Website. College project for Web Technology Lab (34261107), MITS Gwalior. Sample data only.</p>
+</footer>
+</body>
+</html>
